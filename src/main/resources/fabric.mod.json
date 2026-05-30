@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "chrono_portal",
+	"version": "${version}",
+	"name": "Chrono Portal",
+	"description": "Addon for Mentalitys | MR Portal.",
+	"authors": [
+		"mentality"
+	],
+	"contact": {
+		"sources": "https://github.com/sqwiziiy/Chrono-Portal"
+	},
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.mentality.mrportalchrono.ChronoPortal"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"mr-portal": "*"
+	}
+}
