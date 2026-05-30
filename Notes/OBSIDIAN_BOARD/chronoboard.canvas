@@ -1,0 +1,63 @@
+{
+  "nodes": [
+    {
+      "id": "phase-mrp-chrono-01",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_01_ADDON_SCAFFOLD_AUDIT_OR_CREATE.md",
+      "x": 0,
+      "y": 0,
+      "width": 520,
+      "height": 140
+    },
+    {
+      "id": "base-mr-portal-dependency",
+      "type": "text",
+      "text": "Base MR-Portal dependency\nRelative path from Chrono root: ../../MR-portal/\nChrono compiles against the built mr-portal jar.",
+      "x": 620,
+      "y": 0,
+      "width": 460,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-01-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_01_ADDON_SCAFFOLD_AUDIT_OR_CREATE_REPORT.md",
+      "x": 0,
+      "y": 240,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "chrono-api-design",
+      "type": "file",
+      "file": "API_DESIGN.md",
+      "x": 620,
+      "y": 240,
+      "width": 460,
+      "height": 140
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-chrono-01-base",
+      "fromNode": "phase-mrp-chrono-01",
+      "fromSide": "right",
+      "toNode": "base-mr-portal-dependency",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-01-report",
+      "fromNode": "phase-mrp-chrono-01",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-01-report",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-01-api-design",
+      "fromNode": "base-mr-portal-dependency",
+      "fromSide": "bottom",
+      "toNode": "chrono-api-design",
+      "toSide": "top"
+    }
+  ]
+}
