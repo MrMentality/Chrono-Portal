@@ -43,3 +43,11 @@ Current intended direction:
 - Networking and session management follow standard Fabric patterns to ensure stability and thread safety.
 - Handlers are verified to have no side effects on base payment/cooldown logic.
 
+## Chrono Documentation
+
+- `PHASE_MRP_CHRONO_DOCS_1_0_0_ALPHA_README_CHANGELOGS` provides user-facing documentation for the 1.0.0-alpha release.
+- English and Russian READMEs explain the integration with MR-Portal and the installation requirements.
+- Changelogs document the initial MVP feature set while maintaining honest expectations regarding placeholder visuals.
+- Build stability is verified against the documentation changes.
+
+

@@ -134,6 +134,42 @@
       "y": 1440,
       "width": 360,
       "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-docs-alpha",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_DOCS_1_0_0_ALPHA_README_CHANGELOGS.md",
+      "x": 0,
+      "y": 1680,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-docs-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_DOCS_1_0_0_ALPHA_README_CHANGELOGS_REPORT.md",
+      "x": 620,
+      "y": 1680,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "readme-node",
+      "type": "text",
+      "text": "User READMEs\nreadme.md (EN)\nreadme_ru.md (RU)\n1.0.0-alpha requirements & installation.",
+      "x": 0,
+      "y": 1920,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "changelog-node",
+      "type": "text",
+      "text": "Changelogs\nchangelog_1.0.0-alpha.md (EN)\nchangelog_ru_1.0.0-alpha.md (RU)\nMVP feature set documented.",
+      "x": 420,
+      "y": 1920,
+      "width": 360,
+      "height": 140
     }
   ],
   "edges": [
@@ -233,6 +269,34 @@
       "fromNode": "phase-mrp-chrono-03b-validation",
       "fromSide": "bottom",
       "toNode": "gui-tests",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-03b-to-docs",
+      "fromNode": "phase-mrp-chrono-03b-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-docs-alpha",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-docs-report",
+      "fromNode": "phase-mrp-chrono-docs-alpha",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-docs-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-docs-readme",
+      "fromNode": "phase-mrp-chrono-docs-alpha",
+      "fromSide": "bottom",
+      "toNode": "readme-node",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-docs-changelog",
+      "fromNode": "phase-mrp-chrono-docs-alpha",
+      "fromSide": "bottom",
+      "toNode": "changelog-node",
       "toSide": "top"
     }
   ]
