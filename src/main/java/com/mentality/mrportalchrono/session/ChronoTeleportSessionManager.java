@@ -20,8 +20,8 @@ import java.util.WeakHashMap;
 
 public final class ChronoTeleportSessionManager {
 	private static final Map<MinecraftServer, ChronoTeleportSessionManager> INSTANCES = new WeakHashMap<>();
-	private static final int TELEPORT_DELAY_TICKS = 30;
-	private static final int CLEANUP_DELAY_TICKS = 80;
+	public static final int TELEPORT_DELAY_TICKS = 30;
+	public static final int CLEANUP_DELAY_TICKS = 80;
 
 	private final Map<UUID, ChronoTeleportSession> sessionsByPlayer = new HashMap<>();
 

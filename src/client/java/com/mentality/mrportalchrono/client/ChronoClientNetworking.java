@@ -22,7 +22,8 @@ public final class ChronoClientNetworking {
 			Vec3 position = new Vec3(buffer.readDouble(), buffer.readDouble(), buffer.readDouble());
 			float yaw = buffer.readFloat();
 			int durationTicks = buffer.readVarInt();
-			client.execute(() -> ChronoClientEffectManager.addEffect(sessionId, source, dimension, position, yaw, durationTicks));
+			int teleportDelayTicks = buffer.readVarInt();
+			client.execute(() -> ChronoClientEffectManager.addEffect(sessionId, source, dimension, position, yaw, durationTicks, teleportDelayTicks));
 		});
 
 		ClientPlayNetworking.registerGlobalReceiver(ChronoPortalNetworking.CHRONO_EFFECT_END, (client, handler, buffer, responseSender) -> {

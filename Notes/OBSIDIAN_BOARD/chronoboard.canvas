@@ -170,6 +170,105 @@
       "y": 1920,
       "width": 360,
       "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-04",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_04_REFINE_CHRONO_VISUALS_AND_TIMING.md",
+      "x": 0,
+      "y": 2160,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-04-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_04_REFINE_CHRONO_VISUALS_AND_TIMING_REPORT.md",
+      "x": 620,
+      "y": 2160,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "visual-refinement-110",
+      "type": "text",
+      "text": "1.1.0 Visual Refinement\nPhased effects (Windup/Activation/Fade)\nStructured spirals & pulse.",
+      "x": 0,
+      "y": 2400,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "release-docs-archive",
+      "type": "text",
+      "text": "Release Docs Archive\nNotes/RELEASE_DOCS/1.1.0/\nArchived READMEs/Changelogs.",
+      "x": 420,
+      "y": 2400,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-04b-validation",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_04B_1_1_0_RUNTIME_VALIDATION.md",
+      "x": 0,
+      "y": 2640,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-04b-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_04B_1_1_0_RUNTIME_VALIDATION_REPORT.md",
+      "x": 620,
+      "y": 2640,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "release-docs-gate",
+      "type": "text",
+      "text": "Release Docs Gate\nFinalize README/Changelog\nONLY AFTER validation passes.",
+      "x": 1260,
+      "y": 2640,
+      "width": 420,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-04d-aura",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_04D_ADD_TELEPORT_PLAYER_OUTLINE_AURA.md",
+      "x": 0,
+      "y": 2880,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-04d-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_04D_ADD_TELEPORT_PLAYER_OUTLINE_AURA_REPORT.md",
+      "x": 620,
+      "y": 2880,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "player-outline-aura",
+      "type": "text",
+      "text": "Player Outline Aura\nParticle rings & rising spiral\nAttached to local player.",
+      "x": 0,
+      "y": 3120,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "activation-body-pulse",
+      "type": "text",
+      "text": "Activation Body Pulse\nStrong particle burst on body\nFlash particles included.",
+      "x": 420,
+      "y": 3120,
+      "width": 360,
+      "height": 140
     }
   ],
   "edges": [
@@ -297,6 +396,83 @@
       "fromNode": "phase-mrp-chrono-docs-alpha",
       "fromSide": "bottom",
       "toNode": "changelog-node",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-docs-to-04",
+      "fromNode": "phase-mrp-chrono-docs-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-04",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-04-report",
+      "fromNode": "phase-mrp-chrono-04",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-04-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-04-visual",
+      "fromNode": "phase-mrp-chrono-04",
+      "fromSide": "bottom",
+      "toNode": "visual-refinement-110",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-04-archive",
+      "fromNode": "phase-mrp-chrono-04",
+      "fromSide": "bottom",
+      "toNode": "release-docs-archive",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-04-to-04b",
+      "fromNode": "phase-mrp-chrono-04-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-04b-validation",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-04b-report",
+      "fromNode": "phase-mrp-chrono-04b-validation",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-04b-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-04b-gate",
+      "fromNode": "phase-mrp-chrono-04b-validation",
+      "fromSide": "right",
+      "toNode": "release-docs-gate",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-04b-to-04d",
+      "fromNode": "phase-mrp-chrono-04b-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-04d-aura",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-04d-report",
+      "fromNode": "phase-mrp-chrono-04d-aura",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-04d-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-04d-aura",
+      "fromNode": "phase-mrp-chrono-04d-aura",
+      "fromSide": "bottom",
+      "toNode": "player-outline-aura",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-04d-pulse",
+      "fromNode": "phase-mrp-chrono-04d-aura",
+      "fromSide": "bottom",
+      "toNode": "activation-body-pulse",
       "toSide": "top"
     }
   ]

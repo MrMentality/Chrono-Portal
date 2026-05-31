@@ -50,4 +50,20 @@ Current intended direction:
 - Changelogs document the initial MVP feature set while maintaining honest expectations regarding placeholder visuals.
 - Build stability is verified against the documentation changes.
 
+## Chrono 1.1.0 Visual/Timing Refinement
+
+- `PHASE_MRP_CHRONO_04_REFINE_CHRONO_VISUALS_AND_TIMING` implements a structured visual flow.
+- The teleport execution is split into three phases: **Windup**, **Activation**, and **Fade**.
+- The server communicates the exact teleport delay to the client for precise synchronization of the activation pulse.
+- Visuals are improved while maintaining the original handler-based architecture and base-owned resource validation.
+
+- Session cleanup and resource consumption are confirmed to be regression-free.
+
+## Chrono 1.1.0 Player Aura
+
+- `PHASE_MRP_CHRONO_04D_ADD_TELEPORT_PLAYER_OUTLINE_AURA` adds a player-centric visual layer to the teleport animation.
+- A particle-based aura is attached to the teleporting player, consisting of height-specific rings and a vertical spiral.
+- The aura is purely decorative and does not interact with vanilla status effects or scoreboard teams.
+- Activation triggers a secondary particle burst around the player's body to signal the moment of dimension shift.
+
 

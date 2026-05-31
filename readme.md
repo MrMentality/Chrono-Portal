@@ -3,11 +3,11 @@
 Chrono Portal is a Fabric 1.20.1 addon for Mentalitys | MR Portal. It replaces the default MR-Portal teleport execution with a Chrono-style delayed teleport session and placeholder alpha effects.
 
 ## Status
-- Current documented release: 1.0.0-alpha
-- Alpha/MVP release
+- Current documented release: 1.1.0
+- Refined visual/timing behavior over 1.0.0-alpha
 - Teleport execution works
-- Visuals are placeholder and not final
-- Runtime behavior has been manually checked by the developer, but broader testing is still recommended
+- Visuals include distinct Wind-up, Activation, and Fade phases
+- Runtime behavior has been checked by the developer, but broader testing is recommended
 
 ## Requirements
 - Minecraft 1.20.1
