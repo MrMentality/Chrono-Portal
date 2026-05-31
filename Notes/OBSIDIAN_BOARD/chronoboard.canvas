@@ -35,6 +35,105 @@
       "y": 240,
       "width": 460,
       "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-02-design",
+      "type": "file",
+      "file": "CHRONO_HANDLER_EXECUTION_DESIGN.md",
+      "x": 0,
+      "y": 480,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-03",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_03_IMPLEMENT_CHRONO_EXECUTION_MVP.md",
+      "x": 0,
+      "y": 720,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-03-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_03_IMPLEMENT_CHRONO_EXECUTION_MVP_REPORT.md",
+      "x": 620,
+      "y": 720,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "chrono-server-session",
+      "type": "text",
+      "text": "Chrono Server Session\nChronoTeleportSessionManager\nStores sessions, ticks teleport timing, cleanup.",
+      "x": 0,
+      "y": 960,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "chrono-packets",
+      "type": "text",
+      "text": "Chrono Packets\nchrono_effect_start\nchrono_effect_end\nS2C MVP to teleporting player.",
+      "x": 420,
+      "y": 960,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "chrono-client-effect",
+      "type": "text",
+      "text": "Chrono Client Effect\nClient tick particles\nMinimal visible placeholder.",
+      "x": 840,
+      "y": 960,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "chrono-handler-registration",
+      "type": "text",
+      "text": "Handler Registration\nEnabled after MVP session startup became safe.\nPriority 100, default preview spark false.",
+      "x": 1260,
+      "y": 960,
+      "width": 420,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-03b-validation",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_03B_EXECUTION_MVP_RUNTIME_VALIDATION.md",
+      "x": 0,
+      "y": 1200,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-03b-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_03B_EXECUTION_MVP_RUNTIME_VALIDATION_REPORT.md",
+      "x": 620,
+      "y": 1200,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "runtime-startup",
+      "type": "text",
+      "text": "Runtime Startup\nVerify registration logs\nVerify mod loading order.",
+      "x": 0,
+      "y": 1440,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "gui-tests",
+      "type": "text",
+      "text": "GUI Staff/Scroll Tests\nVerify 30-tick delay\nVerify particle swirls.",
+      "x": 420,
+      "y": 1440,
+      "width": 360,
+      "height": 140
     }
   ],
   "edges": [
@@ -57,6 +156,83 @@
       "fromNode": "base-mr-portal-dependency",
       "fromSide": "bottom",
       "toNode": "chrono-api-design",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-01-to-02",
+      "fromNode": "phase-mrp-chrono-01-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-02-design",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-02-to-03",
+      "fromNode": "phase-mrp-chrono-02-design",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-03",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-03-report",
+      "fromNode": "phase-mrp-chrono-03",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-03-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-03-session",
+      "fromNode": "phase-mrp-chrono-03",
+      "fromSide": "bottom",
+      "toNode": "chrono-server-session",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-session-packets",
+      "fromNode": "chrono-server-session",
+      "fromSide": "right",
+      "toNode": "chrono-packets",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-packets-client-effect",
+      "fromNode": "chrono-packets",
+      "fromSide": "right",
+      "toNode": "chrono-client-effect",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-03-registration",
+      "fromNode": "phase-mrp-chrono-03",
+      "fromSide": "bottom",
+      "toNode": "chrono-handler-registration",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-03-to-03b",
+      "fromNode": "phase-mrp-chrono-03-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-03b-validation",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-03b-report",
+      "fromNode": "phase-mrp-chrono-03b-validation",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-03b-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-03b-startup",
+      "fromNode": "phase-mrp-chrono-03b-validation",
+      "fromSide": "bottom",
+      "toNode": "runtime-startup",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-03b-gui",
+      "fromNode": "phase-mrp-chrono-03b-validation",
+      "fromSide": "bottom",
+      "toNode": "gui-tests",
       "toSide": "top"
     }
   ]

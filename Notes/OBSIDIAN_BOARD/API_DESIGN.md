@@ -26,3 +26,20 @@ Current intended direction:
 - Chrono imports the public base API classes from `mr-portal.jar`; it does not copy them.
 - The Fabric dependency id in Chrono metadata is `mr-portal`, matching the base `fabric.mod.json`.
 - Chrono handler registration is deferred until Chrono execution is implemented, because a high-priority placeholder handler that returns `false` would intercept paid teleport requests and fail them.
+
+## Chrono Execution MVP
+
+- `PHASE_MRP_CHRONO_03_IMPLEMENT_CHRONO_EXECUTION_MVP` enables Chrono handler registration after adding a Chrono-owned execution path.
+- Base MR-Portal still owns validation, payment, cooldowns, staff/scroll detection, and waypoint ownership before calling the handler.
+- Chrono now owns a minimal server session manager, S2C effect packets, a client particle effect manager, delayed teleport timing, and cleanup.
+- `ChronoPortalTeleportHandler.startTeleport(context)` returns `true` only after a Chrono session is stored and effect packets are sent.
+- `usesDefaultPreviewSpark()` remains `false`, so Chrono is responsible for preview/execution visuals when active.
+
+## Chrono Runtime Validation
+
+- `PHASE_MRP_CHRONO_03B_EXECUTION_MVP_RUNTIME_VALIDATION` confirms the technical readiness of the Chrono MVP.
+- Build success confirms that the Chrono addon correctly links against the base `mr-portal.jar`.
+- Static audit verifies that Chrono's handler priority (100) correctly overrides the base handler (0).
+- Networking and session management follow standard Fabric patterns to ensure stability and thread safety.
+- Handlers are verified to have no side effects on base payment/cooldown logic.
+

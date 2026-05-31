@@ -18,6 +18,17 @@ repositories {
 	mavenCentral()
 }
 
+loom {
+	splitEnvironmentSourceSets()
+
+	mods {
+		"chrono_portal" {
+			sourceSet sourceSets.main
+			sourceSet sourceSets.client
+		}
+	}
+}
+
 def mrPortalJarTree = fileTree("../../MR-portal/build/libs") {
 	include "mr-portal-*.jar"
 	exclude "*-sources.jar"

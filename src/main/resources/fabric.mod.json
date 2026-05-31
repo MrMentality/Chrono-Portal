@@ -15,6 +15,9 @@
 	"entrypoints": {
 		"main": [
 			"com.mentality.mrportalchrono.ChronoPortal"
+		],
+		"client": [
+			"com.mentality.mrportalchrono.ChronoPortalClient"
 		]
 	},
 	"depends": {

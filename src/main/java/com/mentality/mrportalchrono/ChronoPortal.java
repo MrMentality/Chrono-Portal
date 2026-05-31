@@ -1,5 +1,7 @@
 package com.mentality.mrportalchrono;
 
+import com.mentality.mrportal.api.MRPortalApi;
+import com.mentality.mrportalchrono.session.ChronoTeleportSessionManager;
 import net.fabricmc.api.ModInitializer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -10,7 +12,8 @@ public final class ChronoPortal implements ModInitializer {
 
 	@Override
 	public void onInitialize() {
-		// Registration intentionally deferred until Chrono execution is implemented.
-		LOGGER.info("Chrono Portal initialized with teleport handler registration deferred");
+		ChronoTeleportSessionManager.register();
+		MRPortalApi.registerTeleportHandler(new ChronoPortalTeleportHandler());
+		LOGGER.info("Chrono Portal initialized with teleport handler registration enabled");
 	}
 }
