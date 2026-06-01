@@ -1,6 +1,8 @@
 package com.mentality.mrportalchrono.session;
 
 import com.mentality.mrportal.api.MRPortalTeleportContext;
+import com.mentality.mrportal.config.MRPortalConfig;
+import com.mentality.mrportal.config.MRPortalConfigManager;
 import com.mentality.mrportalchrono.ChronoPortal;
 import com.mentality.mrportalchrono.network.ChronoPortalNetworking;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
@@ -20,7 +22,6 @@ import java.util.WeakHashMap;
 
 public final class ChronoTeleportSessionManager {
 	private static final Map<MinecraftServer, ChronoTeleportSessionManager> INSTANCES = new WeakHashMap<>();
-	public static final int TELEPORT_DELAY_TICKS = 30;
 	public static final int CLEANUP_DELAY_TICKS = 80;
 
 	private final Map<UUID, ChronoTeleportSession> sessionsByPlayer = new HashMap<>();
@@ -53,6 +54,7 @@ public final class ChronoTeleportSessionManager {
 			return false;
 		}
 
+		int delay = teleportDelayTicks(context);
 		long now = context.server().getTickCount();
 		ChronoTeleportSession session = new ChronoTeleportSession(
 			UUID.randomUUID(),
@@ -63,25 +65,32 @@ public final class ChronoTeleportSessionManager {
 			context.sourceYaw(),
 			new Vec3(context.waypoint().x(), context.waypoint().y(), context.waypoint().z()),
 			now,
-			now + TELEPORT_DELAY_TICKS,
-			now + TELEPORT_DELAY_TICKS + CLEANUP_DELAY_TICKS,
+			now + delay,
+			now + delay + CLEANUP_DELAY_TICKS,
 			context.quickTeleport(),
 			context.useScroll(),
 			context.activator(),
-			false
+			false,
+			player.position() // Lock position
 		);
 
 		this.sessionsByPlayer.put(player.getUUID(), session);
 		ChronoPortalNetworking.sendEffectStart(player, session);
 		ChronoPortal.LOGGER.info(
-			"Started Chrono teleport session {} for {} via {} quick={} scroll={}",
+			"Started Chrono teleport session {} for {} via {} quick={} scroll={} delay={}",
 			session.sessionId(),
 			player.getGameProfile().getName(),
 			session.activator(),
 			session.quickTeleport(),
-			session.useScroll()
+			session.useScroll(),
+			delay
 		);
 		return true;
+	}
+
+	private static int teleportDelayTicks(MRPortalTeleportContext context) {
+		MRPortalConfig config = MRPortalConfigManager.get();
+		return context.quickTeleport() ? config.quickFavoritePortalDelayTicks : config.portalOpenDelay;
 	}
 
 	private void tick(MinecraftServer server) {
@@ -92,6 +101,11 @@ public final class ChronoTeleportSessionManager {
 				this.sessionsByPlayer.remove(session.playerId());
 				continue;
 			}
+
+			if (!session.teleported()) {
+				enforceMovementLock(player, session);
+			}
+
 			ServerLevel destinationLevel = server.getLevel(session.destinationDimension());
 			if (destinationLevel == null) {
 				closeSession(player, session);
@@ -107,6 +121,20 @@ public final class ChronoTeleportSessionManager {
 				closeSession(player, session);
 				this.sessionsByPlayer.remove(session.playerId());
 			}
+		}
+	}
+
+	private static void enforceMovementLock(ServerPlayer player, ChronoTeleportSession session) {
+		if (!player.serverLevel().dimension().equals(session.sourceDimension())) {
+			return;
+		}
+		player.setDeltaMovement(Vec3.ZERO);
+		player.fallDistance = 0.0F;
+		player.hurtMarked = true; // Forces delta movement sync to client
+		
+		Vec3 lockPos = session.lockPos();
+		if (player.position().distanceToSqr(lockPos) > 0.001D) {
+			player.teleportTo(player.serverLevel(), lockPos.x, lockPos.y, lockPos.z, player.getYRot(), player.getXRot());
 		}
 	}
 

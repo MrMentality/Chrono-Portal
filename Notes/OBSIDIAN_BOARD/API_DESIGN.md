@@ -66,4 +66,31 @@ Current intended direction:
 - The aura is purely decorative and does not interact with vanilla status effects or scoreboard teams.
 - Activation triggers a secondary particle burst around the player's body to signal the moment of dimension shift.
 
+## Chrono 1.2.0 Timing Balance
+
+- `PHASE_MRP_CHRONO_05_BALANCE_DELAY_GUI_VS_QUICK_FAVORITE_1_2_0` addresses the teleport execution speed discrepancy.
+- Standard GUI-based teleports now use a 60-tick (3 second) delay to match the base MR-Portal portal opening behavior.
+- Quick Favorite teleports use a 30-tick (1.5 second) delay to maintain a fast-action feeling, though the final user-perceived delay includes the base mod's internal queue time.
+- All visual and aura effects are synchronized via the `teleportDelayTicks` field in the start-effect packet, ensuring that the Windup and Activation phases perfectly match the server-side teleport moment.
+
+## Chrono 1.2.0 Timing & Movement Refinement
+
+- `PHASE_MRP_CHRONO_05C_FIX_QUICK_FAVORITE_TIMING_AND_ADD_MOVEMENT_LOCK_1_2_0` enhances the "locked-in" feeling of Chrono teleports.
+- The addon now reads timing settings directly from `MRPortalConfigManager`, eliminating duplicated hardcoded constants.
+- GUI teleports are synchronized to 60 ticks, and Quick Favorite uses a 30-tick Chrono phase (stacked with the base mod's queue).
+- A **Movement Lock** is enforced during the wind-up phase:
+    - Player `deltaMovement` is zeroed.
+    - `hurtMarked` flag is used to force client-side delta sync.
+    - If the player drifts (due to external forces), they are teleported back to their initial `lockPos`.
+    - This ensures players cannot "escape" the Chrono portal visuals during the wind-up period.
+- **1.2.0 Final Release**: Validated as stable; movement lock and timing synchronization confirmed.
+- **Known Visual Limitation**: The source rift is currently centered in front of the player's camera path. This is accepted for the 1.2.0 baseline and may be offset in future iterations.
+
+## Chrono 1.2.0 Runtime Validation
+
+- `PHASE_MRP_CHRONO_05B_1_2_0_DELAY_BALANCE_RUNTIME_VALIDATION` confirms the technical soundness of the split-delay logic.
+- GUI and Quick Favorite paths are verified to trigger their respective 60-tick and 30-tick delays correctly.
+- Visual animations are confirmed to dynamically scale without visual artifacts, maintaining high-quality feedback across all timing scenarios.
+- The base MR-Portal remains untouched, with all resource and cooldown logic functioning as intended.
+
 

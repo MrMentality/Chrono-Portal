@@ -269,6 +269,123 @@
       "y": 3120,
       "width": 360,
       "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05-delay",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_05_BALANCE_DELAY_GUI_VS_QUICK_FAVORITE_1_2_0.md",
+      "x": 0,
+      "y": 3360,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_05_BALANCE_DELAY_GUI_VS_QUICK_FAVORITE_1_2_0_REPORT.md",
+      "x": 620,
+      "y": 3360,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "timing-balance-120",
+      "type": "text",
+      "text": "1.2.0 Timing Balance\nGUI: 60 ticks\nQuick Favorite: 30 ticks",
+      "x": 0,
+      "y": 3600,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "delay-packet-sync",
+      "type": "text",
+      "text": "Delay Packet Sync\nServer sends context-specific delay\nClient visuals scale automatically.",
+      "x": 420,
+      "y": 3600,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05b-validation",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_05B_1_2_0_DELAY_BALANCE_RUNTIME_VALIDATION.md",
+      "x": 0,
+      "y": 3840,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05b-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_05B_1_2_0_DELAY_BALANCE_RUNTIME_VALIDATION_REPORT.md",
+      "x": 620,
+      "y": 3840,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05c-lock",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_05C_FIX_QUICK_FAVORITE_TIMING_AND_ADD_MOVEMENT_LOCK_1_2_0.md",
+      "x": 0,
+      "y": 4080,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05c-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_05C_FIX_QUICK_FAVORITE_TIMING_AND_ADD_MOVEMENT_LOCK_1_2_0_REPORT.md",
+      "x": 620,
+      "y": 4080,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "movement-lock-node",
+      "type": "text",
+      "text": "Movement Lock\nEnforced during wind-up\nZero delta movement + teleport reset.",
+      "x": 0,
+      "y": 4320,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05e-finalize",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_05E_FINALIZE_1_2_0_RELEASE_DOCS.md",
+      "x": 0,
+      "y": 4560,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05e-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_05E_FINALIZE_1_2_0_RELEASE_DOCS_REPORT.md",
+      "x": 620,
+      "y": 4560,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "stable-120-release",
+      "type": "text",
+      "text": "Stable 1.2.0 Release\nFinalized README/Changelog\nArchived release docs.",
+      "x": 0,
+      "y": 4800,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "visual-limitation-docs",
+      "type": "text",
+      "text": "Visual Limitations\nDocumented source rift placement\nFront-of-player baseline accepted.",
+      "x": 420,
+      "y": 4800,
+      "width": 360,
+      "height": 140
     }
   ],
   "edges": [
@@ -462,17 +579,73 @@
       "toSide": "left"
     },
     {
-      "id": "edge-chrono-04d-aura",
-      "fromNode": "phase-mrp-chrono-04d-aura",
+      "id": "edge-chrono-04d-to-05",
+      "fromNode": "phase-mrp-chrono-04d-report",
       "fromSide": "bottom",
-      "toNode": "player-outline-aura",
+      "toNode": "phase-mrp-chrono-05-delay",
       "toSide": "top"
     },
     {
-      "id": "edge-chrono-04d-pulse",
-      "fromNode": "phase-mrp-chrono-04d-aura",
+      "id": "edge-chrono-05-report",
+      "fromNode": "phase-mrp-chrono-05-delay",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-05-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-05-to-05b",
+      "fromNode": "phase-mrp-chrono-05-report",
       "fromSide": "bottom",
-      "toNode": "activation-body-pulse",
+      "toNode": "phase-mrp-chrono-05b-validation",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-05b-report",
+      "fromNode": "phase-mrp-chrono-05b-validation",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-05b-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-05b-to-05c",
+      "fromNode": "phase-mrp-chrono-05b-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-05c-lock",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-05c-report",
+      "fromNode": "phase-mrp-chrono-05c-lock",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-05c-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-05c-to-05e",
+      "fromNode": "phase-mrp-chrono-05c-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-05e-finalize",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-05e-report",
+      "fromNode": "phase-mrp-chrono-05e-finalize",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-05e-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-05e-stable",
+      "fromNode": "phase-mrp-chrono-05e-finalize",
+      "fromSide": "bottom",
+      "toNode": "stable-120-release",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-05e-limitation",
+      "fromNode": "phase-mrp-chrono-05e-finalize",
+      "fromSide": "bottom",
+      "toNode": "visual-limitation-docs",
       "toSide": "top"
     }
   ]

@@ -1,13 +1,13 @@
 # Chrono Portal
 
-Chrono Portal is a Fabric 1.20.1 addon for Mentalitys | MR Portal. It replaces the default MR-Portal teleport execution with a Chrono-style delayed teleport session and placeholder alpha effects.
+Chrono Portal is a Fabric 1.20.1 addon for Mentalitys | MR Portal. It replaces the default MR-Portal teleport execution with a Chrono-style delayed teleport session, movement locking, and refined visual effects.
 
 ## Status
-- Current documented release: 1.1.0
-- Refined visual/timing behavior over 1.0.0-alpha
-- Teleport execution works
-- Visuals include distinct Wind-up, Activation, and Fade phases
-- Runtime behavior has been checked by the developer, but broader testing is recommended
+- **Current release: 1.2.0**
+- Refined visual/timing behavior.
+- Movement lock during wind-up is active.
+- Teleport timing respects base MR-Portal config settings.
+- Release version (Stable).
 
 ## Requirements
 - Minecraft 1.20.1
@@ -23,44 +23,31 @@ Chrono Portal is a Fabric 1.20.1 addon for Mentalitys | MR Portal. It replaces t
 3. Put both in the `mods/` folder.
 4. **Note:** Chrono Portal cannot be used without MR-Portal.
 
-## What it changes
-- Registers a high-priority MR-Portal teleport handler.
-- Disables MR-Portal default preview spark through `usesDefaultPreviewSpark=false`.
-- Uses Chrono-owned server session tracking.
-- Sends Chrono start/end effect packets.
-- Performs delayed teleport after a short wind-up (30 ticks).
-- Uses placeholder client particle/sound effects.
+## Features
+- **Phased Teleportation**: Distinct Wind-up, Activation, and Fade phases.
+- **Movement Lock**: Players are anchored to their start position during the teleport wind-up to ensure visual consistency.
+- **Dynamic Timing**: Automatically synchronizes with MR-Portal's `portalOpenDelay` and `quickFavoritePortalDelayTicks` settings.
+- **Player Aura**: A structured particle aura (rings and vertical spiral) that follows the teleporting player.
+- **Refined Audio**: Custom sound triggers for start and activation moments.
+
+## Known Visual Limitations
+- **Source Rift Placement**: The source teleport rift currently appears directly in front of the player (centered on the body/camera path). This is intended for the 1.2.0 release and will be refined in future updates.
 
 ## What MR-Portal still owns
-- Waypoint ownership.
-- GUI validation.
+- Waypoint ownership and GUI validation.
 - Same-dimension rules.
-- Item/staff/scroll detection.
-- Ender pearl payment.
-- Scroll consumption.
-- Staff cooldown.
-- Quick favorite activation path.
-
-## Current MVP limitations
-- Visuals are not final.
-- Effects are simple placeholder particles/sounds.
-- Effects are currently sent mainly to the teleporting player.
-- Source/destination tracking for nearby players is future work.
-- Timing/animation style will be refined later.
+- Item/staff/scroll detection and consumption.
+- Ender pearl payment and staff cooldowns.
 
 ## Usage
 - Use MR-Portal normally.
-- Create/select waypoint in MR-Portal GUI.
-- Use Portal Staff / Teleport Scroll / Infinite Staff.
-- Chrono takes over the teleport execution when installed.
-- Quick favorite should also use Chrono execution.
+- Create/select waypoint in MR-Portal GUI or use the Quick Favorite keybind.
+- Chrono takes over the teleport execution, locking movement until the dimension shift occurs.
 
 ## Build
-To build the project:
 ```bash
 JAVA_HOME=/usr/lib/jvm/java-21-openjdk ./gradlew build
 ```
-Note: Target compatibility is Java 17, but Java 21 is used for the build environment in this workspace.
 
 ## Source
 https://github.com/sqwiziiy/Chrono-Portal

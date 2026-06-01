@@ -21,8 +21,9 @@ public record ChronoTeleportSession(
 	boolean quickTeleport,
 	boolean useScroll,
 	MRPortalTeleportActivator activator,
-	boolean teleported
-) {
+	boolean teleported,
+	Vec3 lockPos
+	) {
 	public ChronoTeleportSession markTeleported() {
 		return new ChronoTeleportSession(
 			this.sessionId,
@@ -38,9 +39,11 @@ public record ChronoTeleportSession(
 			this.quickTeleport,
 			this.useScroll,
 			this.activator,
-			true
+			true,
+			this.lockPos
 		);
 	}
+
 
 	public int remainingLifetime(long currentTick) {
 		return (int) Math.max(1L, this.cleanupTick - currentTick);
