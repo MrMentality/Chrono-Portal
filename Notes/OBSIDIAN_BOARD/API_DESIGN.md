@@ -66,6 +66,13 @@ Current intended direction:
 - The aura is purely decorative and does not interact with vanilla status effects or scoreboard teams.
 - Activation triggers a secondary particle burst around the player's body to signal the moment of dimension shift.
 
+## Chrono 1.3.0 Polish & Visual Alignment
+
+- `PHASE_MRP_CHRONO_06_AUDIT_AND_IMPLEMENT_1_3_0_FIXES` focuses on structural visual consistency.
+- The **Source Rift** visuals are now anchored to the player body instead of the fixed `sourcePos` offset.
+- This ensures that the Chrono portal effect fully envelops the teleporting player, avoiding a "detached" look.
+- The **Movement Lock** threshold is increased to 0.01D to ensure a smoother experience while still preventing movement during wind-up.
+
 ## Chrono 1.2.0 Timing Balance
 
 - `PHASE_MRP_CHRONO_05_BALANCE_DELAY_GUI_VS_QUICK_FAVORITE_1_2_0` addresses the teleport execution speed discrepancy.

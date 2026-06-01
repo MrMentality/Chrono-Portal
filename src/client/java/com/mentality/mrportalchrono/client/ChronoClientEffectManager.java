@@ -72,10 +72,6 @@ public final class ChronoClientEffectManager {
 		boolean isWindup = effect.age < effect.teleportDelayTicks;
 		if (!isWindup && effect.age > effect.teleportDelayTicks + 20) return; // Disappear shortly after teleport
 
-		double progress = isWindup 
-			? (double) effect.age / effect.teleportDelayTicks 
-			: 1.0D - (double) (effect.age - effect.teleportDelayTicks) / 20.0D;
-
 		// Aura rings
 		double radius = 0.55D + 0.1D * Math.sin(effect.age * 0.1D);
 		double swirl = effect.age * 0.25D;
@@ -166,27 +162,47 @@ public final class ChronoClientEffectManager {
 			double zOffset = Math.sin(angle) * radius;
 			double yOffset = Math.sin(effect.age * 0.2D + index) * 0.3D + 0.8D;
 
+			double anchorX = effect.position.x;
+			double anchorY = effect.position.y;
+			double anchorZ = effect.position.z;
+
+			// Align source rift with local player body if possible
+			if (effect.source && client.player != null) {
+				anchorX = client.player.getX();
+				anchorY = client.player.getY();
+				anchorZ = client.player.getZ();
+			}
+
 			if (isWindup) {
 				client.level.addParticle(
 					effect.source ? ParticleTypes.ELECTRIC_SPARK : ParticleTypes.PORTAL,
-					effect.position.x + xOffset,
-					effect.position.y + yOffset,
-					effect.position.z + zOffset,
+					anchorX + xOffset,
+					anchorY + yOffset,
+					anchorZ + zOffset,
 					-xOffset * 0.05D, 0.02D, -zOffset * 0.05D
 				);
 			} else {
 				client.level.addParticle(
 					effect.source ? ParticleTypes.ENCHANT : ParticleTypes.END_ROD,
-					effect.position.x + xOffset,
-					effect.position.y + yOffset,
-					effect.position.z + zOffset,
+					anchorX + xOffset,
+					anchorY + yOffset,
+					anchorZ + zOffset,
 					0.0D, 0.01D, 0.0D
 				);
 			}
 		}
 
+		double anchorX = effect.position.x;
+		double anchorY = effect.position.y;
+		double anchorZ = effect.position.z;
+		if (effect.source && client.player != null) {
+			anchorX = client.player.getX();
+			anchorY = client.player.getY();
+			anchorZ = client.player.getZ();
+		}
+
 		if (effect.age % 5 == 0) {
-			client.level.addParticle(ParticleTypes.SMOKE, effect.position.x, effect.position.y + 0.1D, effect.position.z, 0.0D, 0.02D, 0.0D);
+			client.level.addParticle(ParticleTypes.SMOKE, anchorX, anchorY + 0.1D, anchorZ, 0.0D, 0.02D, 0.0D);
 		}
 	}
 

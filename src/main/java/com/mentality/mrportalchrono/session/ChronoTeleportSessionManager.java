@@ -133,7 +133,7 @@ public final class ChronoTeleportSessionManager {
 		player.hurtMarked = true; // Forces delta movement sync to client
 		
 		Vec3 lockPos = session.lockPos();
-		if (player.position().distanceToSqr(lockPos) > 0.001D) {
+		if (player.position().distanceToSqr(lockPos) > 0.01D) {
 			player.teleportTo(player.serverLevel(), lockPos.x, lockPos.y, lockPos.z, player.getYRot(), player.getXRot());
 		}
 	}

@@ -26,5 +26,8 @@
 		"java": ">=17",
 		"fabric-api": "*",
 		"mr-portal": "*"
-	}
+	},
+	"mixins": [
+		"chrono_portal.mixins.json"
+	]
 }

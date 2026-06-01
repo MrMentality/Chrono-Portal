@@ -370,20 +370,38 @@
       "height": 140
     },
     {
-      "id": "stable-120-release",
-      "type": "text",
-      "text": "Stable 1.2.0 Release\nFinalized README/Changelog\nArchived release docs.",
+      "id": "phase-mrp-chrono-06-fixes",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_06_AUDIT_AND_IMPLEMENT_1_3_0_FIXES.md",
       "x": 0,
       "y": 4800,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-06-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_06_AUDIT_AND_IMPLEMENT_1_3_0_FIXES_REPORT.md",
+      "x": 620,
+      "y": 4800,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "source-rift-alignment",
+      "type": "text",
+      "text": "Source Rift Alignment\nAnchored to player body\nEnsures visual wrap around player.",
+      "x": 0,
+      "y": 5040,
       "width": 360,
       "height": 140
     },
     {
-      "id": "visual-limitation-docs",
+      "id": "lock-polish",
       "type": "text",
-      "text": "Visual Limitations\nDocumented source rift placement\nFront-of-player baseline accepted.",
+      "text": "Lock Polish\nIncreased threshold to 0.01D\nReduced wind-up jitter.",
       "x": 420,
-      "y": 4800,
+      "y": 5040,
       "width": 360,
       "height": 140
     }
@@ -635,17 +653,31 @@
       "toSide": "left"
     },
     {
-      "id": "edge-chrono-05e-stable",
-      "fromNode": "phase-mrp-chrono-05e-finalize",
+      "id": "edge-chrono-05e-to-06",
+      "fromNode": "phase-mrp-chrono-05e-report",
       "fromSide": "bottom",
-      "toNode": "stable-120-release",
+      "toNode": "phase-mrp-chrono-06-fixes",
       "toSide": "top"
     },
     {
-      "id": "edge-chrono-05e-limitation",
-      "fromNode": "phase-mrp-chrono-05e-finalize",
+      "id": "edge-chrono-06-report",
+      "fromNode": "phase-mrp-chrono-06-fixes",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-06-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-06-alignment",
+      "fromNode": "phase-mrp-chrono-06-fixes",
       "fromSide": "bottom",
-      "toNode": "visual-limitation-docs",
+      "toNode": "source-rift-alignment",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-06-lock",
+      "fromNode": "phase-mrp-chrono-06-fixes",
+      "fromSide": "bottom",
+      "toNode": "lock-polish",
       "toSide": "top"
     }
   ]
