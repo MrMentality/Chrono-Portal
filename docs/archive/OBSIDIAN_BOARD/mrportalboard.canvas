@@ -1,0 +1,191 @@
+{
+  "nodes": [
+    {
+      "id": "workspace-root",
+      "type": "text",
+      "text": "Workspace Root\n/home/mentality/scripts/java_minecraft_mod_prortal_from_mr",
+      "x": 0,
+      "y": 0,
+      "width": 360,
+      "height": 120
+    },
+    {
+      "id": "mr-portal-base",
+      "type": "text",
+      "text": "MR-portal base mod\nMR-portal/",
+      "x": 460,
+      "y": 0,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "base-notes",
+      "type": "text",
+      "text": "Base Notes Only\nMR-portal/Notes/",
+      "x": 460,
+      "y": 200,
+      "width": 320,
+      "height": 120
+    },
+    {
+      "id": "api-design",
+      "type": "file",
+      "file": "MR-portal/Notes/OBSIDIAN_BOARD/API_DESIGN.md",
+      "x": 860,
+      "y": 0,
+      "width": 360,
+      "height": 120
+    },
+    {
+      "id": "base-board-readme",
+      "type": "file",
+      "file": "MR-portal/Notes/OBSIDIAN_BOARD/README.md",
+      "x": 860,
+      "y": 200,
+      "width": 360,
+      "height": 120
+    },
+    {
+      "id": "base-phases",
+      "type": "text",
+      "text": "Base Workspace Phases\nMR-portal/Notes/OBSIDIAN_BOARD/PHASES/",
+      "x": 1260,
+      "y": 0,
+      "width": 400,
+      "height": 120
+    },
+    {
+      "id": "phase-workspace-01",
+      "type": "file",
+      "file": "MR-portal/Notes/OBSIDIAN_BOARD/PHASES/PHASE_MRP_WORKSPACE_01_CLEAN_PROJECT_ROOT.md",
+      "x": 1700,
+      "y": 0,
+      "width": 440,
+      "height": 120
+    },
+    {
+      "id": "phase-workspace-02",
+      "type": "file",
+      "file": "MR-portal/Notes/OBSIDIAN_BOARD/PHASES/PHASE_MRP_WORKSPACE_02_FIX_NOTES_LAYOUT.md",
+      "x": 1700,
+      "y": 180,
+      "width": 440,
+      "height": 120
+    },
+    {
+      "id": "base-reports",
+      "type": "text",
+      "text": "Base Reports\nMR-portal/Notes/REPORTS&AUDITS/",
+      "x": 1260,
+      "y": 380,
+      "width": 400,
+      "height": 120
+    },
+    {
+      "id": "phase01-report",
+      "type": "file",
+      "file": "MR-portal/Notes/REPORTS&AUDITS/PHASE_MRP_WORKSPACE_01_CLEAN_PROJECT_ROOT_REPORT.md",
+      "x": 1700,
+      "y": 380,
+      "width": 460,
+      "height": 120
+    },
+    {
+      "id": "phase02-report",
+      "type": "file",
+      "file": "MR-portal/Notes/REPORTS&AUDITS/PHASE_MRP_WORKSPACE_02_FIX_NOTES_LAYOUT_REPORT.md",
+      "x": 1700,
+      "y": 560,
+      "width": 460,
+      "height": 120
+    },
+    {
+      "id": "chrono-pointer",
+      "type": "text",
+      "text": "Chrono addon notes pointer\nFrom MR-portal/: ../Add-ons/Chrono/Notes/\nAddon design docs stay there.",
+      "x": 460,
+      "y": 400,
+      "width": 420,
+      "height": 140
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-root-base",
+      "fromNode": "workspace-root",
+      "fromSide": "right",
+      "toNode": "mr-portal-base",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-base-notes",
+      "fromNode": "mr-portal-base",
+      "fromSide": "bottom",
+      "toNode": "base-notes",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-base-api",
+      "fromNode": "mr-portal-base",
+      "fromSide": "right",
+      "toNode": "api-design",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-notes-readme",
+      "fromNode": "base-notes",
+      "fromSide": "right",
+      "toNode": "base-board-readme",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-notes-phases",
+      "fromNode": "base-notes",
+      "fromSide": "right",
+      "toNode": "base-phases",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-phase01",
+      "fromNode": "base-phases",
+      "fromSide": "right",
+      "toNode": "phase-workspace-01",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-phase02",
+      "fromNode": "base-phases",
+      "fromSide": "right",
+      "toNode": "phase-workspace-02",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-notes-reports",
+      "fromNode": "base-notes",
+      "fromSide": "right",
+      "toNode": "base-reports",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-report01",
+      "fromNode": "base-reports",
+      "fromSide": "right",
+      "toNode": "phase01-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-report02",
+      "fromNode": "base-reports",
+      "fromSide": "right",
+      "toNode": "phase02-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-pointer",
+      "fromNode": "base-notes",
+      "fromSide": "bottom",
+      "toNode": "chrono-pointer",
+      "toSide": "top"
+    }
+  ]
+}

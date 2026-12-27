@@ -1,0 +1,828 @@
+{
+  "nodes": [
+    {
+      "id": "phase-mrp-chrono-01",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_01_ADDON_SCAFFOLD_AUDIT_OR_CREATE.md",
+      "x": 0,
+      "y": 0,
+      "width": 520,
+      "height": 140
+    },
+    {
+      "id": "base-mr-portal-dependency",
+      "type": "text",
+      "text": "Base MR-Portal dependency\nRelative path from Chrono root: ../../MR-portal/\nChrono compiles against the built mr-portal jar.",
+      "x": 620,
+      "y": 0,
+      "width": 460,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-01-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_01_ADDON_SCAFFOLD_AUDIT_OR_CREATE_REPORT.md",
+      "x": 0,
+      "y": 240,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "chrono-api-design",
+      "type": "file",
+      "file": "API_DESIGN.md",
+      "x": 620,
+      "y": 240,
+      "width": 460,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-02-design",
+      "type": "file",
+      "file": "CHRONO_HANDLER_EXECUTION_DESIGN.md",
+      "x": 0,
+      "y": 480,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-03",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_03_IMPLEMENT_CHRONO_EXECUTION_MVP.md",
+      "x": 0,
+      "y": 720,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-03-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_03_IMPLEMENT_CHRONO_EXECUTION_MVP_REPORT.md",
+      "x": 620,
+      "y": 720,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "chrono-server-session",
+      "type": "text",
+      "text": "Chrono Server Session\nChronoTeleportSessionManager\nStores sessions, ticks teleport timing, cleanup.",
+      "x": 0,
+      "y": 960,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "chrono-packets",
+      "type": "text",
+      "text": "Chrono Packets\nchrono_effect_start\nchrono_effect_end\nS2C MVP to teleporting player.",
+      "x": 420,
+      "y": 960,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "chrono-client-effect",
+      "type": "text",
+      "text": "Chrono Client Effect\nClient tick particles\nMinimal visible placeholder.",
+      "x": 840,
+      "y": 960,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "chrono-handler-registration",
+      "type": "text",
+      "text": "Handler Registration\nEnabled after MVP session startup became safe.\nPriority 100, default preview spark false.",
+      "x": 1260,
+      "y": 960,
+      "width": 420,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-03b-validation",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_03B_EXECUTION_MVP_RUNTIME_VALIDATION.md",
+      "x": 0,
+      "y": 1200,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-03b-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_03B_EXECUTION_MVP_RUNTIME_VALIDATION_REPORT.md",
+      "x": 620,
+      "y": 1200,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "runtime-startup",
+      "type": "text",
+      "text": "Runtime Startup\nVerify registration logs\nVerify mod loading order.",
+      "x": 0,
+      "y": 1440,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "gui-tests",
+      "type": "text",
+      "text": "GUI Staff/Scroll Tests\nVerify 30-tick delay\nVerify particle swirls.",
+      "x": 420,
+      "y": 1440,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-docs-alpha",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_DOCS_1_0_0_ALPHA_README_CHANGELOGS.md",
+      "x": 0,
+      "y": 1680,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-docs-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_DOCS_1_0_0_ALPHA_README_CHANGELOGS_REPORT.md",
+      "x": 620,
+      "y": 1680,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "readme-node",
+      "type": "text",
+      "text": "User READMEs\nreadme.md (EN)\nreadme_ru.md (RU)\n1.0.0-alpha requirements & installation.",
+      "x": 0,
+      "y": 1920,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "changelog-node",
+      "type": "text",
+      "text": "Changelogs\nchangelog_1.0.0-alpha.md (EN)\nchangelog_ru_1.0.0-alpha.md (RU)\nMVP feature set documented.",
+      "x": 420,
+      "y": 1920,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-04",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_04_REFINE_CHRONO_VISUALS_AND_TIMING.md",
+      "x": 0,
+      "y": 2160,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-04-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_04_REFINE_CHRONO_VISUALS_AND_TIMING_REPORT.md",
+      "x": 620,
+      "y": 2160,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "visual-refinement-110",
+      "type": "text",
+      "text": "1.1.0 Visual Refinement\nPhased effects (Windup/Activation/Fade)\nStructured spirals & pulse.",
+      "x": 0,
+      "y": 2400,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "release-docs-archive",
+      "type": "text",
+      "text": "Release Docs Archive\nNotes/RELEASE_DOCS/1.1.0/\nArchived READMEs/Changelogs.",
+      "x": 420,
+      "y": 2400,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-04b-validation",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_04B_1_1_0_RUNTIME_VALIDATION.md",
+      "x": 0,
+      "y": 2640,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-04b-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_04B_1_1_0_RUNTIME_VALIDATION_REPORT.md",
+      "x": 620,
+      "y": 2640,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "release-docs-gate",
+      "type": "text",
+      "text": "Release Docs Gate\nFinalize README/Changelog\nONLY AFTER validation passes.",
+      "x": 1260,
+      "y": 2640,
+      "width": 420,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-04d-aura",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_04D_ADD_TELEPORT_PLAYER_OUTLINE_AURA.md",
+      "x": 0,
+      "y": 2880,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-04d-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_04D_ADD_TELEPORT_PLAYER_OUTLINE_AURA_REPORT.md",
+      "x": 620,
+      "y": 2880,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "player-outline-aura",
+      "type": "text",
+      "text": "Player Outline Aura\nParticle rings & rising spiral\nAttached to local player.",
+      "x": 0,
+      "y": 3120,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "activation-body-pulse",
+      "type": "text",
+      "text": "Activation Body Pulse\nStrong particle burst on body\nFlash particles included.",
+      "x": 420,
+      "y": 3120,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05-delay",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_05_BALANCE_DELAY_GUI_VS_QUICK_FAVORITE_1_2_0.md",
+      "x": 0,
+      "y": 3360,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_05_BALANCE_DELAY_GUI_VS_QUICK_FAVORITE_1_2_0_REPORT.md",
+      "x": 620,
+      "y": 3360,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "timing-balance-120",
+      "type": "text",
+      "text": "1.2.0 Timing Balance\nGUI: 60 ticks\nQuick Favorite: 30 ticks",
+      "x": 0,
+      "y": 3600,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "delay-packet-sync",
+      "type": "text",
+      "text": "Delay Packet Sync\nServer sends context-specific delay\nClient visuals scale automatically.",
+      "x": 420,
+      "y": 3600,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05b-validation",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_05B_1_2_0_DELAY_BALANCE_RUNTIME_VALIDATION.md",
+      "x": 0,
+      "y": 3840,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05b-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_05B_1_2_0_DELAY_BALANCE_RUNTIME_VALIDATION_REPORT.md",
+      "x": 620,
+      "y": 3840,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05c-lock",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_05C_FIX_QUICK_FAVORITE_TIMING_AND_ADD_MOVEMENT_LOCK_1_2_0.md",
+      "x": 0,
+      "y": 4080,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05c-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_05C_FIX_QUICK_FAVORITE_TIMING_AND_ADD_MOVEMENT_LOCK_1_2_0_REPORT.md",
+      "x": 620,
+      "y": 4080,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "movement-lock-node",
+      "type": "text",
+      "text": "Movement Lock\nEnforced during wind-up\nZero delta movement + teleport reset.",
+      "x": 0,
+      "y": 4320,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05e-finalize",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_05E_FINALIZE_1_2_0_RELEASE_DOCS.md",
+      "x": 0,
+      "y": 4560,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-05e-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_05E_FINALIZE_1_2_0_RELEASE_DOCS_REPORT.md",
+      "x": 620,
+      "y": 4560,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-06-fixes",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_06_AUDIT_AND_IMPLEMENT_1_3_0_FIXES.md",
+      "x": 0,
+      "y": 4800,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-06-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_06_AUDIT_AND_IMPLEMENT_1_3_0_FIXES_REPORT.md",
+      "x": 620,
+      "y": 4800,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "source-rift-alignment",
+      "type": "text",
+      "text": "Source Rift Alignment\nAnchored to player body\nEnsures visual wrap around player.",
+      "x": 0,
+      "y": 5040,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "lock-polish",
+      "type": "text",
+      "text": "Lock Polish\nIncreased threshold to 0.01D\nReduced wind-up jitter.",
+      "x": 420,
+      "y": 5040,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-06b-quick",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_06B_FIX_QUICK_FAVORITE_CHRONO_START_TIMING_1_3_0.md",
+      "x": 0,
+      "y": 5280,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-06b-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_06B_FIX_QUICK_FAVORITE_CHRONO_START_TIMING_1_3_0_REPORT.md",
+      "x": 620,
+      "y": 5280,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "quick-favorite-start-timing",
+      "type": "text",
+      "text": "Quick Favorite Start Timing\nImmediate handler invocation\nQueue bypass via Mixin.",
+      "x": 0,
+      "y": 5520,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "no-invisible-wait",
+      "type": "text",
+      "text": "No Invisible Wait\nConsistent UX with manual GUI\nImmediate visual/aura response.",
+      "x": 420,
+      "y": 5520,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "custom-preview-policy",
+      "type": "text",
+      "text": "Custom Handler Policy\nBypass queue when handler\ndisables default preview.",
+      "x": 840,
+      "y": 5520,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-06d-finalize",
+      "type": "file",
+      "file": "PHASES/PHASE_MRP_CHRONO_06D_FINALIZE_1_3_0_RELEASE_DOCS.md",
+      "x": 0,
+      "y": 5760,
+      "width": 560,
+      "height": 140
+    },
+    {
+      "id": "phase-mrp-chrono-06d-report",
+      "type": "file",
+      "file": "../REPORTS&AUDITS/PHASE_MRP_CHRONO_06D_FINALIZE_1_3_0_RELEASE_DOCS_REPORT.md",
+      "x": 620,
+      "y": 5760,
+      "width": 580,
+      "height": 140
+    },
+    {
+      "id": "stable-130-release",
+      "type": "text",
+      "text": "Stable 1.3.0 Release\nFinalized README/Changelog\nArchived release docs.",
+      "x": 0,
+      "y": 6000,
+      "width": 360,
+      "height": 140
+    },
+    {
+      "id": "visual-limitation-docs",
+      "type": "text",
+      "text": "Visual Limitations\nDocumented source rift placement\nFront-of-player baseline accepted.",
+      "x": 420,
+      "y": 6000,
+      "width": 360,
+      "height": 140
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-chrono-01-base",
+      "fromNode": "phase-mrp-chrono-01",
+      "fromSide": "right",
+      "toNode": "base-mr-portal-dependency",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-01-report",
+      "fromNode": "phase-mrp-chrono-01",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-01-report",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-01-api-design",
+      "fromNode": "base-mr-portal-dependency",
+      "fromSide": "bottom",
+      "toNode": "chrono-api-design",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-01-to-02",
+      "fromNode": "phase-mrp-chrono-01-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-02-design",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-02-to-03",
+      "fromNode": "phase-mrp-chrono-02-design",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-03",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-03-report",
+      "fromNode": "phase-mrp-chrono-03",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-03-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-03-session",
+      "fromNode": "phase-mrp-chrono-03",
+      "fromSide": "bottom",
+      "toNode": "chrono-server-session",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-session-packets",
+      "fromNode": "chrono-server-session",
+      "fromSide": "right",
+      "toNode": "chrono-packets",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-packets-client-effect",
+      "fromNode": "chrono-packets",
+      "fromSide": "right",
+      "toNode": "chrono-client-effect",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-03-registration",
+      "fromNode": "phase-mrp-chrono-03",
+      "fromSide": "bottom",
+      "toNode": "chrono-handler-registration",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-03-to-03b",
+      "fromNode": "phase-mrp-chrono-03-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-03b-validation",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-03b-report",
+      "fromNode": "phase-mrp-chrono-03b-validation",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-03b-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-03b-startup",
+      "fromNode": "phase-mrp-chrono-03b-validation",
+      "fromSide": "bottom",
+      "toNode": "runtime-startup",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-03b-gui",
+      "fromNode": "phase-mrp-chrono-03b-validation",
+      "fromSide": "bottom",
+      "toNode": "gui-tests",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-03b-to-docs",
+      "fromNode": "phase-mrp-chrono-03b-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-docs-alpha",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-docs-report",
+      "fromNode": "phase-mrp-chrono-docs-alpha",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-docs-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-docs-readme",
+      "fromNode": "phase-mrp-chrono-docs-alpha",
+      "fromSide": "bottom",
+      "toNode": "readme-node",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-docs-changelog",
+      "fromNode": "phase-mrp-chrono-docs-alpha",
+      "fromSide": "bottom",
+      "toNode": "changelog-node",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-docs-to-04",
+      "fromNode": "phase-mrp-chrono-docs-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-04",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-04-report",
+      "fromNode": "phase-mrp-chrono-04",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-04-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-04-visual",
+      "fromNode": "phase-mrp-chrono-04",
+      "fromSide": "bottom",
+      "toNode": "visual-refinement-110",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-04-archive",
+      "fromNode": "phase-mrp-chrono-04",
+      "fromSide": "bottom",
+      "toNode": "release-docs-archive",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-04-to-04b",
+      "fromNode": "phase-mrp-chrono-04-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-04b-validation",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-04b-report",
+      "fromNode": "phase-mrp-chrono-04b-validation",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-04b-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-04b-gate",
+      "fromNode": "phase-mrp-chrono-04b-validation",
+      "fromSide": "right",
+      "toNode": "release-docs-gate",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-04b-to-04d",
+      "fromNode": "phase-mrp-chrono-04b-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-04d-aura",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-04d-report",
+      "fromNode": "phase-mrp-chrono-04d-aura",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-04d-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-04d-to-05",
+      "fromNode": "phase-mrp-chrono-04d-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-05-delay",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-05-report",
+      "fromNode": "phase-mrp-chrono-05-delay",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-05-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-05-to-05b",
+      "fromNode": "phase-mrp-chrono-05-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-05b-validation",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-05b-report",
+      "fromNode": "phase-mrp-chrono-05b-validation",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-05b-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-05b-to-05c",
+      "fromNode": "phase-mrp-chrono-05b-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-05c-lock",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-05c-report",
+      "fromNode": "phase-mrp-chrono-05c-lock",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-05c-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-05c-to-05e",
+      "fromNode": "phase-mrp-chrono-05c-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-05e-finalize",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-05e-report",
+      "fromNode": "phase-mrp-chrono-05e-finalize",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-05e-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-05e-to-06",
+      "fromNode": "phase-mrp-chrono-05e-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-06-fixes",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-06-report",
+      "fromNode": "phase-mrp-chrono-06-fixes",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-06-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-06-alignment",
+      "fromNode": "phase-mrp-chrono-06-fixes",
+      "fromSide": "bottom",
+      "toNode": "source-rift-alignment",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-06-lock",
+      "fromNode": "phase-mrp-chrono-06-fixes",
+      "fromSide": "bottom",
+      "toNode": "lock-polish",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-06-to-06b",
+      "fromNode": "phase-mrp-chrono-06-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-06b-quick",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-06b-report",
+      "fromNode": "phase-mrp-chrono-06b-quick",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-06b-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-06b-timing",
+      "fromNode": "phase-mrp-chrono-06b-quick",
+      "fromSide": "bottom",
+      "toNode": "quick-favorite-start-timing",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-06b-no-wait",
+      "fromNode": "phase-mrp-chrono-06b-quick",
+      "fromSide": "bottom",
+      "toNode": "no-invisible-wait",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-06b-policy",
+      "fromNode": "phase-mrp-chrono-06b-quick",
+      "fromSide": "bottom",
+      "toNode": "custom-preview-policy",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-06b-to-06d",
+      "fromNode": "phase-mrp-chrono-06b-report",
+      "fromSide": "bottom",
+      "toNode": "phase-mrp-chrono-06d-finalize",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-06d-report",
+      "fromNode": "phase-mrp-chrono-06d-finalize",
+      "fromSide": "right",
+      "toNode": "phase-mrp-chrono-06d-report",
+      "toSide": "left"
+    },
+    {
+      "id": "edge-chrono-06d-stable",
+      "fromNode": "phase-mrp-chrono-06d-finalize",
+      "fromSide": "bottom",
+      "toNode": "stable-130-release",
+      "toSide": "top"
+    },
+    {
+      "id": "edge-chrono-06d-limitation",
+      "fromNode": "phase-mrp-chrono-06d-finalize",
+      "fromSide": "bottom",
+      "toNode": "visual-limitation-docs",
+      "toSide": "top"
+    }
+  ]
+}

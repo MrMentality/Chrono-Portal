@@ -31,4 +31,4 @@ The menu uses MR Portal’s `portalOpenDelay`; Quick Favorite uses `quickFavorit
 2. Install [MR Portal 2.3.0](https://modrinth.com/mod/mr-portal/version/bpZ5E5zH) or a compatible later release. Chrono is not a standalone waypoint mod.
 3. Put `chrono-portal-1.3.0.jar` from [Modrinth](https://modrinth.com/mod/mentalitys-chrono-portal) or [GitHub Releases](https://github.com/MrMentality/Chrono-Portal/releases/tag/1.3) in `mods/` beside the base mod. For multiplayer, install on the server and on each client. Do not install the `-sources.jar`.
 
-[Documentation](docs/README.md) · [Report an issue](https://github.com/MrMentality/Chrono-Portal/issues) · [License: CC0 1.0](LICENSE)
+[Documentation](docs/README.md) · [Report an issue](https://github.com/MrMentality/Chrono-Portal/issues) · [License: GPL-3.0-only](LICENSE)

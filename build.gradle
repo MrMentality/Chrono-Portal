@@ -29,10 +29,23 @@ loom {
 	}
 }
 
-def mrPortalJarTree = fileTree("../../MR-portal/build/libs") {
-	include "mr-portal-*.jar"
-	exclude "*-sources.jar"
-	exclude "*-dev.jar"
+// Keep the existing local workspace layout; CI can supply the verified dependency explicitly.
+def mrPortalJarOverride = providers.gradleProperty("mrPortalJar")
+def mrPortalJars
+if (mrPortalJarOverride.isPresent()) {
+	mrPortalJars = files(file(mrPortalJarOverride.get()))
+} else {
+	mrPortalJars = fileTree("../../MR-portal/build/libs") {
+		include "mr-portal-*.jar"
+		exclude "*-sources.jar"
+		exclude "*-dev.jar"
+	}
+}
+if (mrPortalJars.files.size() != 1 || !mrPortalJars.singleFile.isFile()
+		|| !mrPortalJars.singleFile.name.endsWith(".jar")
+		|| mrPortalJars.singleFile.name.endsWith("-sources.jar")
+		|| mrPortalJars.singleFile.name.endsWith("-dev.jar")) {
+	throw new GradleException("Expected one MR Portal runtime JAR. Build MR Portal first or set -PmrPortalJar=/absolute/path/to/mr-portal-2.3.0.jar.")
 }
 
 dependencies {
@@ -41,7 +54,7 @@ dependencies {
 	modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
 	modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 
-	modImplementation files(mrPortalJarTree.files)
+	modImplementation mrPortalJars
 }
 
 processResources {
@@ -65,4 +78,9 @@ java {
 
 jar {
 	inputs.property "archivesName", project.base.archivesName
+	from("LICENSE")
+}
+
+tasks.named("sourcesJar", Jar) {
+	from("LICENSE")
 }
